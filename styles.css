@@ -110,3 +110,41 @@ nav{flex-wrap:wrap}
 .registration-button:hover{color:#1e547e;text-decoration-color:currentColor}
 .registration-button span[aria-hidden]{display:inline-block;margin-left:4px}
 @media(max-width:900px){.about-layout{flex-direction:column;gap:24px}.about-layout .about-copy{font-size:17px;line-height:1.75}.registration-platforms{flex:auto;align-self:center;width:210px}}
+
+.conference-colophon{
+  display:grid;grid-template-columns:5fr 6fr;align-items:stretch;
+  color:#fff;background:#102e4c;padding:0;border:0;
+}
+.colophon-event{
+  padding:44px clamp(26px,4vw,56px);
+  background-image:linear-gradient(90deg,rgba(10,37,64,.88),rgba(13,43,73,.7) 65%,#102e4c 100%),url("hkbu-banner-background.png");
+  background-position:center;background-size:cover;
+}
+.colophon-event .colophon-brand{font:600 clamp(30px,3.2vw,44px)/1.12 Georgia,serif;letter-spacing:.01em;color:#fff}
+.colophon-event .colophon-brand span{font-weight:400;font-style:italic;color:#f2d59b}
+.colophon-event p{
+  margin:14px 0 0;
+  font:normal 19px/1.35 Georgia,"Times New Roman",serif;
+  color:#fff;
+}
+.colophon-event small{
+  display:block;
+  margin-top:4px;
+  font:normal 15px/1.5 Georgia,"Times New Roman",serif;
+  color:#edf3f7;
+}
+.colophon-credit{align-self:center;padding:30px clamp(26px,4vw,56px) 30px 24px;}
+.colophon-credit h2{display:flex;gap:12px;align-items:center;margin:0 0 14px;border:0;padding:0;font:700 clamp(23px,2.3vw,28px)/1.18 Georgia,serif;letter-spacing:normal;color:#f2d59b}
+.colophon-credit h2:before{content:"";display:block;width:32px;height:2px;background:#e0bc77}
+.colophon-credit p{margin:0;max-width:39ch;font:400 clamp(18px,1.8vw,24px)/1.45 Georgia,serif;color:#fff;text-wrap:pretty}
+@media(max-width:700px){
+ .conference-colophon{grid-template-columns:1fr}
+ .colophon-event{padding:28px 26px}
+ .colophon-credit{padding:4px 26px 30px}
+}
+
+.colophon-brand:hover { color: white; }
+@media print {
+  .conference-colophon, .colophon-event { background: white; }
+  .conference-colophon :is(.colophon-brand, .colophon-brand span, h2, p, small) { color: #123e6c; }
+}
