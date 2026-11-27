@@ -148,3 +148,10 @@ nav{flex-wrap:wrap}
   .conference-colophon, .colophon-event { background: white; }
   .conference-colophon :is(.colophon-brand, .colophon-brand span, h2, p, small) { color: #123e6c; }
 }
+
+.programme-venue { margin: 0 0 18px; }
+.talk-title { display: block; line-height: 1.45; }
+.talk-speaker, .flash-speakers { margin-top: 5px; font-size: .93em; }
+.talk-speaker summary { cursor: pointer; color: #234966; }
+.talk-speaker p { margin: 6px 0 0; line-height: 1.5; }
+.flash-speakers { margin-bottom: 0; padding-left: 1.25em; }
